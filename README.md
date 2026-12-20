@@ -1,6 +1,12 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.8
+
+- Corregge l'applicazione dell'offset gruppo alle scene RGBW locali persistenti.
+- Ripristina il sesto LED e la cromaticità esatta del colore fisso dopo il riavvio.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.7
 
 - Ripristina il numero di LED RGBW dalla scena fissa salvata prima di ricreare il frame al boot.

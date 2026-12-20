@@ -1,6 +1,13 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.9
+
+- La palette dei colori fissi usa ora uno scenario standard RGBW, con i quattro valori salvati in NVS.
+- Al riavvio tutti i LED e la cromaticità RGBW tornano identici alla selezione effettuata.
+- Le vecchie palette fisse in SPIFFS vengono migrate automaticamente alla nuova memoria NVS.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.8
 
 - Corregge l'applicazione dell'offset gruppo alle scene RGBW locali persistenti.

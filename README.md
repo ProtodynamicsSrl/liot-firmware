@@ -1,6 +1,12 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.6
+
+- Corregge il ripristino del colore RGBW fisso dopo un power-cycle: il frame LED viene reinviato dopo l'abilitazione dell'uscita a 24 V.
+- Il motore e i LED ripartono quindi con l'ultimo stato luminoso selezionato.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.5
 
 - Corregge la persistenza della scena colore fisso: l’ultimo colore RGBW viene ripristinato dopo il riavvio del controller.

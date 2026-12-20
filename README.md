@@ -1,6 +1,12 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.13
+
+- La palette colori fissi sospende la playlist memorizzata, impedendo che sovrascriva e spenga il colore appena scelto.
+- La selezione di un successivo scenario dinamico riabilita normalmente la playlist.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.12
 
 - La palette colori fissi scrive immediatamente l'RGBW su ogni pixel configurato, senza transizioni o frame intermedi spenti.

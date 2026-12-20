@@ -1,6 +1,12 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.14
+
+- Il colore fisso viene ora salvato come frame statico RGBW completo in NVS.
+- Al riavvio tutti i pixel, incluso il sesto, ricevono gli stessi valori RGBW selezionati senza ricalcoli o scenari temporizzati.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.13
 
 - La palette colori fissi sospende la playlist memorizzata, impedendo che sovrascriva e spenga il colore appena scelto.

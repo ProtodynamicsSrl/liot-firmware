@@ -1,6 +1,12 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.11
+
+- Un retry OTA Wi-Fi annulla correttamente l'upload precedente prima di riaprire la partizione firmware.
+- Evita l'errore HTTP 500 causato da una sessione `Update` rimasta aperta dopo una perdita di rete.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.10
 
 - La scelta dalla palette colori fissi accende immediatamente la lampada e applica il frame RGBW selezionato.

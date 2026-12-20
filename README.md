@@ -1,6 +1,12 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.15
+
+- Il driver invia soltanto i byte RGBW dei pixel effettivamente configurati.
+- Elimina gli zeri oltre fine catena che cancellavano il frame, provocando il doppio tocco, colori alterati e il sesto LED spento.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.14
 
 - Il colore fisso viene ora salvato come frame statico RGBW completo in NVS.

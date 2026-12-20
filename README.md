@@ -1,6 +1,12 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.10
+
+- La scelta dalla palette colori fissi accende immediatamente la lampada e applica il frame RGBW selezionato.
+- Corregge il caso in cui un precedente stato OFF impediva alla nuova palette di illuminare i LED.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.9
 
 - La palette dei colori fissi usa ora uno scenario standard RGBW, con i quattro valori salvati in NVS.

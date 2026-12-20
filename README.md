@@ -1,6 +1,12 @@
 # liot-firmware
 Pacchetti firmware OTA firmati per LIOT
 
+## PRDYELE0048 0.0.12
+
+- La palette colori fissi scrive immediatamente l'RGBW su ogni pixel configurato, senza transizioni o frame intermedi spenti.
+- Corregge i LED che restavano al frame precedente/spento dopo la selezione di un colore.
+- Manifest OTA: `PRDYELE0048/latest.json`.
+
 ## PRDYELE0048 0.0.11
 
 - Un retry OTA Wi-Fi annulla correttamente l'upload precedente prima di riaprire la partizione firmware.
